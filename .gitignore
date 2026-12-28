@@ -1,0 +1,9 @@
+# Generated reports
+reports/
+
+# Activity logs
+logs/
+
+# Temporary files
+*.tmp
+*.log
